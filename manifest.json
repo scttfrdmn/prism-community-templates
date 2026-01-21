@@ -1,0 +1,28 @@
+{
+  "name": "prism-community-templates",
+  "version": "1.0.0",
+  "description": "Community-contributed templates for Prism research computing platform",
+  "repository": "https://github.com/scttfrdmn/prism-community-templates",
+  "homepage": "https://github.com/scttfrdmn/prism-community-templates",
+  "license": "MIT",
+  "maintainers": [
+    {
+      "name": "Prism Team",
+      "email": "prism@example.com",
+      "github": "scttfrdmn"
+    }
+  ],
+  "categories": [
+    "bioinformatics",
+    "machine-learning",
+    "specialized-software",
+    "data-engineering",
+    "web-development"
+  ],
+  "template_schema_version": "1.0",
+  "prism_min_version": "0.5.0",
+  "last_updated": "2026-01-21",
+  "trust_level": "community",
+  "verified_templates": [],
+  "featured_templates": []
+}
